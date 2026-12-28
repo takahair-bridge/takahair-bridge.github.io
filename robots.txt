@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://takahair-bridge.github.io/sitemap.xml
